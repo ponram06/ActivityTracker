@@ -1,0 +1,2 @@
+learn hacking|Study|20.0|10.0
+learn java|Study|30.0|1.0
